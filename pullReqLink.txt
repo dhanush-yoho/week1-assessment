@@ -1,2 +1,2 @@
 
-pullReqLink - https://github.com/dhanush-yoho/week1-assessment/pulls
+pullReqLink - https://github.com/dhanush-yoho/week1-assessment/pull/1
